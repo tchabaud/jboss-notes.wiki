@@ -71,6 +71,8 @@ $JBOSS_HOME/bin/domain.sh -b 0.0.0.0 -bmanagement 0.0.0.0
 # Deployment
 
 ## Deployment procedure
+ 
+Common mistake : when using groups, don't forget to assign (*Runtime* -> *Manage deployments* -> *Assign*) your components to the wanted group, otherwise it won't deploy ...
 
 ### Automatic
 
