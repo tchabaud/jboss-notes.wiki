@@ -87,7 +87,7 @@ Common mistake : when using groups, don't forget to assign (*Runtime* -> *Manage
 
 There's several way to deploy components :
 
-- Automatic
+- Automatic (add/remove component with *.deploy* / *.undeployed* to *$JBOSS_HOME/deployments* folder)
 - Partial
 - Web console (*Runtime* -> *Manage deployments* -> *Add*)
 - Jboss CLI (*cd deployment* -> *deploy \<path/to/war\>*, *--all-server-groups* to deploy on all groups)
