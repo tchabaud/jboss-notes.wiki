@@ -21,3 +21,8 @@
 ```
     $JBOSS_HOME/bin/domain.sh -Djboss.domain.base.dir=/full/path/to/jboss/home/slave
 ```
+
+## Change binding interface
+```
+$JBOSS_HOME/bin/domain.sh -b 0.0.0.0 -bmanagement 0.0.0.0
+```
