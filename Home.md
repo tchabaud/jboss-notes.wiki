@@ -57,3 +57,7 @@ $JBOSS_HOME/bin/domain.sh -b 0.0.0.0 -bmanagement 0.0.0.0
 ## Datasources
 
 **WARNING** : Always check which profile (configuration) is used by server before creating Datasources.
+
+### Add a JDBC driver
+
+From Jboss web console, go to *Runtime* -> *Content-repository* -> *Add*
