@@ -19,7 +19,7 @@ List of deployable components :
 - war (webapps)
 - rar (connectors)
 - ear (enterprise applications)
-- sar (service archive, jboss specific component)
+- sar (service archive, jboss specific)
 
 # Configuration
 
