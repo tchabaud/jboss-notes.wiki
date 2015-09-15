@@ -74,6 +74,8 @@ $JBOSS_HOME/bin/domain.sh -b 0.0.0.0 -bmanagement 0.0.0.0
 
 ### Automatic
 
+
+
 ### Partial
 
 ### Web console
