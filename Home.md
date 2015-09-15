@@ -67,6 +67,11 @@ then in *\<management\>* section, add this :
 ```
 $JBOSS_HOME/bin/domain.sh -b 0.0.0.0 -bmanagement 0.0.0.0
 ```
+## Launch jboss-cli in GUI mode
+
+```
+$JBOSS_HOME/bin/jboss-cli.sh --connect --gui
+```
 
 # Deployment
 
@@ -78,8 +83,8 @@ There's several way to deploy components :
 
 - Automatic
 - Partial
-- Web console
-- Jboss CLI
+- Web console (*Runtime* -> *Manage deployments* -> *Add*)
+- Jboss CLI (*cd deployment* -> )
 
 ## Datasources
 
