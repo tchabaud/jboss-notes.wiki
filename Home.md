@@ -10,6 +10,8 @@
 
 # Configuration
 
+jvm definitions can be overriden in different scope (domain, host, etc ...)
+
 ## Create a slave configuration for domain
 
 ```
