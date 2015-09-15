@@ -42,7 +42,7 @@ then in *<management>* section, add this :
 </security-realms>
 ```
 
-*login* is specified as name attribute for <host>
+*login* is specified as name attribute for \<host\>
 
 ## Start JBoss using alternate config
 
