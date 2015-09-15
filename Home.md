@@ -15,6 +15,16 @@
 ```
     cp -r $JBOSS_HOME/domain $JBOSS_HOME/slave
 ```
+## Set the master IP Address to connect to
+
+Edit $JBOSS_HOME/slave/configuration/host.xml 
+
+```xml
+    <domain-controller>
+    <!-- Alternative remote domain controller configuration with a host and port -->
+        <remote host="${jboss.domain.master.address:127.0.0.1}" port="${jboss.domain.master.port:9999}" security-realm="ManagementRealm"/>
+    </domain-controller>
+```
 
 ## Start JBoss using alternate config
 
