@@ -1,14 +1,15 @@
-# JBoss cluster
+# Definitions
 
-- An host is a physical or a virtual machine.
+## Host
 
-- A JBoss domain is composed of several hosts.
+An host is a physical or a virtual machine.
 
-- Each host has a Process Controller JVM, an Host Controller JVM, and one or several server instances.
+## Domain
 
-- Instances can be consolidated using server groups feature. For instance you can create a production group for all production server, and another group called pre-production.
+A JBoss domain is composed of several hosts. Each host in the domain has a Process Controller JVM, an Host Controller JVM, and one or several server instances.
+Instances can be consolidated using server groups feature. For instance you can create a production group for all production server, and another group called pre-production.
 
-# Components
+## Components
 
 A component is a deployable artefact which has a standard structure and an interface.
 
