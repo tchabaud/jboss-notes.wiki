@@ -15,9 +15,9 @@
 ```
     cp -r $JBOSS_HOME/domain $JBOSS_HOME/slave
 ```
-## Set the master IP Address to connect to
+## Configure slave to connect to master
 
-Edit $JBOSS_HOME/slave/configuration/host.xml 
+- Edit *$JBOSS_HOME/slave/configuration/host.xml*
 
 ```xml
     <domain-controller>
@@ -36,3 +36,4 @@ Edit $JBOSS_HOME/slave/configuration/host.xml
 ```
 $JBOSS_HOME/bin/domain.sh -b 0.0.0.0 -bmanagement 0.0.0.0
 ```
+
