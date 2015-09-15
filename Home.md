@@ -1,4 +1,4 @@
-JBoss config :
+# JBoss cluster
 
 - An host is a physical or a virtual machine.
 
@@ -7,6 +7,8 @@ JBoss config :
 - Each host has a Process Controller JVM, an Host Controller JVM, and one or several server instances.
 
 - Instances can be consolidated using server groups feature.
+
+# Configuration
 
 - To create a slave configuration for domain : 
 
