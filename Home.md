@@ -67,6 +67,19 @@ then in *\<management\>* section, add this :
 ```
 $JBOSS_HOME/bin/domain.sh -b 0.0.0.0 -bmanagement 0.0.0.0
 ```
+
+# Deployment
+
+## Deployment procedure
+
+### Automatic
+
+### Partial
+
+### Web console
+
+### Jboss CLI
+
 ## Datasources
 
 **WARNING** : Always check which profile (configuration) is used by server before creating Datasources.
