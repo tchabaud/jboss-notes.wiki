@@ -58,7 +58,7 @@ $JBOSS_HOME/bin/domain.sh -b 0.0.0.0 -bmanagement 0.0.0.0
 
 **WARNING** : Always check which profile (configuration) is used by server before creating Datasources.
 
-Differences between XA and non XA-datasources : XA data sources handle 2 phases commit protocol.
+Differences between XA and non XA-datasources : XA data sources handle 2 phases commit protocol (for distributed transactions).
 
 ### Add a JDBC driver
 
