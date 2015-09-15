@@ -8,6 +8,10 @@
 
 - Instances can be consolidated using server groups feature. For instance you can create a production group for all production server, and another group called pre-production.
 
+# Components
+
+A component is a deployable artefact which has a standard structure and an interface.
+
 # Configuration
 
 jvm definitions can be overriden in different scope (domain, host, etc ...)
