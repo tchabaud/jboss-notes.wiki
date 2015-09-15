@@ -6,7 +6,7 @@
 
 - Each host has a Process Controller JVM, an Host Controller JVM, and one or several server instances.
 
-- Instances can be consolidated using server groups feature.
+- Instances can be consolidated using server groups feature. For instance you can create a production group for all production server, and another group called pre-production.
 
 # Configuration
 
