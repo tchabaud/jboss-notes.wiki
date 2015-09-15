@@ -73,6 +73,12 @@ $JBOSS_HOME/bin/domain.sh -b 0.0.0.0 -bmanagement 0.0.0.0
 $JBOSS_HOME/bin/jboss-cli.sh --connect --gui
 ```
 
+## Deploy a componenent on all groups
+
+```
+deploy <path/to/component> --all-server-groups
+```
+
 # Deployment
 
 ## Deployment procedure
