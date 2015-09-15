@@ -56,4 +56,4 @@ $JBOSS_HOME/bin/domain.sh -b 0.0.0.0 -bmanagement 0.0.0.0
 ```
 ## Datasources
 
-WARNING : Always check which profile is used by server before creating Datasource.
+**WARNING** : Always check which profile (configuration) is used by server before creating Datasources.
