@@ -13,11 +13,11 @@ Instances can be consolidated using server groups feature. For instance you can 
 
 A component is a deployable artefact which has a standard structure and an interface.
 
-List of deployable components :
+List of deployable components ((N) == activation priority order) :
 
-- jar (libraries, EJB, etc ...)
-- war (webapps)
-- rar (connectors)
+- rar (connectors) (1)
+- jar (libraries, EJB, etc ...) (2)
+- war (webapps) (3)
 - ear (enterprise applications)
 - sar (service archive, jboss specific)
 
