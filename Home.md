@@ -84,7 +84,7 @@ There's several way to deploy components :
 - Automatic
 - Partial
 - Web console (*Runtime* -> *Manage deployments* -> *Add*)
-- Jboss CLI (*cd deployment* -> )
+- Jboss CLI (*cd deployment* -> *deploy \<path/to/war\>*)
 
 ## Datasources
 
