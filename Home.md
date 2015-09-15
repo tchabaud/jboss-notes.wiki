@@ -42,7 +42,7 @@ jvm definitions can be overriden in different scope (domain, host, etc ...)
         <remote host="${jboss.domain.master.address:127.0.0.1}" port="${jboss.domain.master.port:9999}" security-realm="ManagementRealm"/>
     </domain-controller>
 ```
-then in *<management>* section, add this :
+then in *\<management\>* section, add this :
 
 ```xml
 <security-realms>
