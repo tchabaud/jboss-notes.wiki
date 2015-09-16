@@ -124,4 +124,5 @@ There's three types of EJB :
 
 ## HornetQ
 
-Jboss full's profile uses HornetQ to provide MOM mechanism.
+- Jboss full's profile uses HornetQ to provide MOM mechanism.
+- With JBoss, there's no differences between logical and pĥysical queues.
