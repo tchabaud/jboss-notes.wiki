@@ -115,9 +115,13 @@ From Jboss web console, go to *Runtime* -> *Content-repository* -> *Add*
 - Point to Point
 - Publish / Subscribe mode
 
-# EJB
+## EJB
 
 There's three types of EJB :
 - EJB Session
 - EJB Entity
 - EJB MDB (Message Driven Bean) : special type of component dedicated to message reception handling.
+
+## HornetQ
+
+Jboss full's profile uses HornetQ to provide MOM mechanism.
