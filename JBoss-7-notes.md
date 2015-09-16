@@ -141,7 +141,7 @@ JBoss logging is based on [log4j](http://logging.apache.org/log4j/1.2/). So it's
 
 [JAAS](https://en.wikipedia.org/wiki/Java_Authentication_and_Authorization_Service) : J2EE service which allows to define users and permissions.
 
-It's a declarative security model, you can update application configuration to define access control rules.
+It's a declarative security model, you can update application configuration to define access control rules, and security constraints.
 
 ## Confidentiality
 
