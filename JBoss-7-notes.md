@@ -79,6 +79,10 @@ $JBOSS_HOME/bin/jboss-cli.sh --connect --gui
 deploy <path/to/component> --all-server-groups
 ```
 
+## Create JMS queue
+
+*Configuration* -> Profile *full* -> *Messaging* -> *Destinations*
+
 # Deployment
 
 ## Deployment procedure
