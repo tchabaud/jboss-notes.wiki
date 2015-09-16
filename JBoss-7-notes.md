@@ -112,8 +112,8 @@ From Jboss web console, go to *Runtime* -> *Content-repository* -> *Add*
 
 ## Transfer modes
 
-- Point to Point
-- Publish / Subscribe mode
+- Point to Point (with Queues)
+- Publish / Subscribe mode (with Topics)
 
 ## EJB
 
