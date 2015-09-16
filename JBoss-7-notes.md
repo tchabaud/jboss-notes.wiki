@@ -133,4 +133,4 @@ There's three types of EJB :
 
 # Logs handling
 
-JBoss logging is based on log4j. So it's possible to use a custom handler to send several server logs to an Apache Chainsaw instance.
+JBoss logging is based on [log4j](http://logging.apache.org/log4j/1.2/). So it's possible to use a custom handler to send several server logs to an Apache Chainsaw instance.
