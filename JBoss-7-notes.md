@@ -148,7 +148,7 @@ Security constraints are based on :
 - resources collections.
 - roles
 
-An authentication method must be defined at server level.
+An authentication method (Basic Http auth, Client certificate, etc ...) must be defined at server level.
 
 ## Confidentiality
 
