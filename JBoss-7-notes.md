@@ -150,5 +150,7 @@ Security constraints are based on :
 
 An authentication method (Basic Http auth, Client certificate, etc ...) must be defined at server level.
 
+A realm must also be defined.
+
 ## Confidentiality
 
