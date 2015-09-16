@@ -178,7 +178,7 @@ Edit security domain *other*, with following configuration :
 
 - Generate new auto-signed certificate :
 ```sh
-keytool -genkey -alias dwkey -keyalg RSA -keysize 512 -keystore dw_identity.jks
+keytool -genkey -alias dwkey -keyalg RSA -keysize 2048 -keystore dw_identity.jks
 ```
 
 - Generate CSR
