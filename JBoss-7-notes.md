@@ -188,6 +188,5 @@ keytool –certreq –v –alias dwkey –file dw_cert_request.pem –keypass dw
 
 - Import signed cert from CA
 ```sh
-keytool –import –alias dwkey –file dw_cert_reply.pem –keypass dwkeypass –keystore dw_identity.jks
+keytool –import –alias dwkey –file dw_cert_reply.pem –keypass dwkeypass –keystore dw_identity.jks –storepass dwstorepass
 ```
-–storepass dwstorepass
