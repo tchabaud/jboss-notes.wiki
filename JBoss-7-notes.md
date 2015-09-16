@@ -119,7 +119,7 @@ From Jboss web console, go to *Runtime* -> *Content-repository* -> *Add*
 - Point to Point (with Queues)
 - Publish / Subscribe mode (with Topics)
 
-## EJB
+## EJBhttps://en.wikipedia.org/wiki/Java_Authentication_and_Authorization_Service
 
 There's three types of EJB :
 - EJB Session
@@ -139,7 +139,7 @@ JBoss logging is based on [log4j](http://logging.apache.org/log4j/1.2/). So it's
 
 ## Access control
 
-JAAS : J2EE service which allows to define users and permissions.
+[JAAS](https://en.wikipedia.org/wiki/Java_Authentication_and_Authorization_Service) : J2EE service which allows to define users and permissions.
 
 It's a declarative security model, you can update application configuration to define access control rules.
 
