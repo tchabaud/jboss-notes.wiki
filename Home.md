@@ -102,4 +102,8 @@ Differences between XA and non XA-datasources : XA data sources handle 2 phases 
 
 From Jboss web console, go to *Runtime* -> *Content-repository* -> *Add*
 
+## JMS (Java Message Service) resources
 
+- Asynchronous message sending.
+- Senders and Receivers use queues over a MOM (Message Oriented Middleware).
+- It's a unidirectional communication mode.
