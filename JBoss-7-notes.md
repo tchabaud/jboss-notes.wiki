@@ -143,5 +143,10 @@ JBoss logging is based on [log4j](http://logging.apache.org/log4j/1.2/). So it's
 
 It's a declarative security model, you can update application configuration to define access control rules, and security constraints.
 
+Security constraints are based on : 
+
+- resources collections.
+- roles
+
 ## Confidentiality
 
