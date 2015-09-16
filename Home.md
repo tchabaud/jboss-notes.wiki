@@ -107,3 +107,6 @@ From Jboss web console, go to *Runtime* -> *Content-repository* -> *Add*
 - Asynchronous message sending.
 - Senders and Receivers use queues over a MOM (Message Oriented Middleware).
 - It's a unidirectional communication mode.
+- To guarantee messages delivery, MOM needs a transactional system and persistence mechanism.
+- By default, **No delivery guarantee**
+
