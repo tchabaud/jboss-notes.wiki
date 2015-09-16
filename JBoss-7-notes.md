@@ -172,6 +172,8 @@ Edit security domain *other*, with following configuration :
 </security-domain>
 ```
 
+**DON'T FORGET TO COPY** *domain.xml* **TO SLAVE CONFIGURATION**
+
 ## Confidentiality
 
 
