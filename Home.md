@@ -115,6 +115,9 @@ From Jboss web console, go to *Runtime* -> *Content-repository* -> *Add*
 - Point to Point
 - Publish / Subscribe mode
 
-## MDB
+# EJB
 
-Message Driven Bean : special type of component dedicated to message reception handling.
+There's three types of EJB :
+- EJB Session
+- EJB Entity
+- EJB MDB (Message Driven Bean) : special type of component dedicated to message reception handling.
