@@ -152,5 +152,9 @@ An authentication method (Basic Http auth, Client certificate, etc ...) must be 
 
 A realm must also be defined.
 
+## Users / Roles from database
+
+
+
 ## Confidentiality
 
