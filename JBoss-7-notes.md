@@ -119,7 +119,7 @@ From Jboss web console, go to *Runtime* -> *Content-repository* -> *Add*
 - Point to Point (with Queues)
 - Publish / Subscribe mode (with Topics)
 
-## EJBhttps://en.wikipedia.org/wiki/Java_Authentication_and_Authorization_Service
+## EJB
 
 There's three types of EJB :
 - EJB Session
@@ -147,6 +147,8 @@ Security constraints are based on :
 
 - resources collections.
 - roles
+
+An authentication method must be defined at server level.
 
 ## Confidentiality
 
