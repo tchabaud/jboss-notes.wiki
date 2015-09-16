@@ -130,3 +130,7 @@ There's three types of EJB :
 
 - Jboss full's profile uses HornetQ to provide MOM mechanism.
 - With JBoss, there's no differences between logical and pĥysical queues.
+
+# Logs handling
+
+JBoss logging is based on log4j. So it's possible to use a custom handler to send several server logs to an Apache Chainsaw instance.
