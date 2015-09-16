@@ -176,4 +176,18 @@ Edit security domain *other*, with following configuration :
 
 ## Confidentiality
 
+- Generate new auto-signed certificate :
+```sh
+keytool –genkey –alias dwkey –keyalg RSA –keysize 512 –keystore dw_identity.jks
+```
 
+- Generate CSR
+```sh
+keytool –certreq –v –alias dwkey –file dw_cert_request.pem –keypass dwkeypass –keystore dw_identity.jks
+```
+
+- Import signed cert from CA
+```sh
+keytool –import –alias dwkey –file dw_cert_reply.pem –keypass dwkeypass –keystore dw_identity.jks
+```
+–storepass dwstorepass
