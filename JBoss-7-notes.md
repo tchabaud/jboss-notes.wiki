@@ -154,7 +154,23 @@ A realm must also be defined.
 
 ## Users / Roles from database
 
+Edit security domain *other*, with following configuration :
 
+```xml
+<security-domain name="other" cache-type="default">
+	<authentication>
+	    <login-module code="Remoting" flag="optional">
+		<module-option name="password-stacking" value="useFirstPass"/>
+	    </login-module>
+	    <login-module code="RealmDirect" flag="optional"/>
+	    <login-module code="Database" flag="required">
+		<module-option name="dsJndiName" value="java:/jdbc/SecurityDS"/>
+		<module-option name="principalsQuery" value="select password from t_users where login=?"/>
+		<module-option name="rolesQuery" value="select role from t_roles where login=?"/>
+	    </login-module>
+	</authentication>
+</security-domain>
+```
 
 ## Confidentiality
 
