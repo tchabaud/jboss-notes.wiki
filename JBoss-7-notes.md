@@ -134,3 +134,14 @@ There's three types of EJB :
 # Logs handling
 
 JBoss logging is based on [log4j](http://logging.apache.org/log4j/1.2/). So it's possible to use a custom handler to send several server logs to an Apache Chainsaw instance.
+
+# Security
+
+## Access control
+
+JAAS : J2EE service which allows to define users and permissions.
+
+It's a declarative security model, you can update application configuration to define access control rules.
+
+## Confidentiality
+
